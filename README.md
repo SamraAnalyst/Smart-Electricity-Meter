@@ -19,5 +19,5 @@ Here is a breakdown of the Python logic I used:
 * **Finding the Free Day:** Used the built-in `min()` function to find the lowest usage, and `.index()` to find out which day of the week it was.
 * **Final Calculation:** Subtracted the free day's units from the total, and multiplied by `0.25` to get the final predicted bill.
 
-## 📸 Code & Output Preview
+## 📸 Output Preview
 ![Smart Meter Output](Output.preview.png)
